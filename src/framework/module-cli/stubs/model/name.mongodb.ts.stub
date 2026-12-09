@@ -1,0 +1,10 @@
+import type { ObjectId } from "mongodb";
+import { db } from "@/database/index.js";
+
+export interface {{ClassName}} {
+  _id: ObjectId;
+  createdAt: Date;
+  updatedAt: Date;
+}
+
+export const {{tableVariable}} = db.collection<{{ClassName}}>("{{tableName}}");

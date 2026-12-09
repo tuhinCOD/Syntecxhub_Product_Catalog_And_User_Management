@@ -1,0 +1,17 @@
+import { {{tableVariable}} } from "@/modules/{{module}}/database/models/{{name}}.js";
+
+export const table = {{tableVariable}};
+
+export default async function {{ClassName}}Seeder() {
+  const rows: Record<string, unknown>[] = [
+    // Add your seed data here
+    // Example:
+    // { name: "{{ClassName}} 1" },
+  ];
+
+  for (const row of rows) {
+    await {{tableVariable}}.insertOne({ ...row, createdAt: new Date(), updatedAt: new Date() });
+  }
+
+  console.log("{{ClassName}} seeder completed");
+}
